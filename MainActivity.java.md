@@ -21,4 +21,4 @@ This code takes care of the cases of when either the Move or the Resize radio bu
 # Button (Log)
 ~Line 155
 
-Start reading at ~Line 173. First we create the message that will be shown in the alert dialog/ popup when a user clicks the Log button.
+Start reading at ~Line 173. First we create the message that will be shown in the alert dialog/ popup when a user clicks the Log button. The "positive" and "negative" buttons are set to play the stars video or the photography video. In the "Stars" case, the startPres() function is called to make the buttons invisible and change the gesture mode such that users can no longer adjust the video. The video then starts playing. 
