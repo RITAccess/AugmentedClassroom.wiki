@@ -1,3 +1,3 @@
 Glass Video Player
 
-[MainActivity.java](https://github.com/RITAccess/AugmentedClassroom/wiki/CustomVideoView.java)
+[MainActivity.java](https://github.com/RITAccess/AugmentedClassroom/wiki/MainActivity.java)
