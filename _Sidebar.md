@@ -1,3 +1,5 @@
+[Home](https://github.com/RITAccess/AugmentedClassroom/wiki)
+
 Glass Video Player
 
 [MainActivity.java](https://github.com/RITAccess/AugmentedClassroom/wiki/MainActivity.java)
